@@ -1,0 +1,38 @@
+[database]
+type = "postgres"
+dns = "host=127.0.0.1 user=postgres password=123456 dbname=lihongbin port=5432 sslmode=disable search_path=auth_wrap"
+
+[[protocols]]
+name       = "auth_wrap_rdp_1"
+protocol   = "rdp"
+local_ip   = "192.168.6.208"
+local_port = 3390
+auth_port  = 3389
+
+[[protocols]]
+name       = "auth_wrap_mysql_1"
+protocol   = "mysql"
+local_ip   = "127.0.0.1"
+local_port = 3307
+auth_port  = 3306
+
+[[protocols]]
+name       = "auth_wrap_postgres_1"
+protocol   = "postgres"
+local_ip   = "127.0.0.1"
+local_port = 5433
+auth_port  = 5432
+
+[[protocols]]
+name       = "auth_wrap_redis_1"
+protocol   = "redis"
+local_ip   = "127.0.0.1"
+local_port = 6380
+auth_port  = 6379
+
+[[protocols]]
+name       = "auth_wrap_mongo_1"
+protocol   = "mongo"
+local_ip   = "127.0.0.1"
+local_port = 27018
+auth_port  = 27017
